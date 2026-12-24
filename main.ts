@@ -12,6 +12,12 @@
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
+// Emberfall Vale — Lantern Courier: this entrypoint packages my lantern-delivery
+// game (the static files under game/, plus screenshots/) into the output
+// directory and writes dossier.json for the judge. The gameplay itself lives
+// in game/; main.ts only hands that folder in, unchanged in spirit from the kit.
+console.log('Emberfall Vale — Lantern Courier');
+
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
 import { join } from 'node:path';
