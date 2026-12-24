@@ -1,5 +1,9 @@
 # Emberfall Vale — Lantern Courier
 
+[![make.fun bounty](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/c/best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/ykt28733-pixel/emberfall-vale/rank.svg)](https://make.fun/c/best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/ykt28733-pixel/emberfall-vale/reward.svg)](https://make.fun/c/best-open-world-game-20261224-0000)
+
 An original open-world delivery game built for make.fun's "Make the best open world game" bounty ($175 in USDC).
 
 One valley, eight named districts — Lantern Harbor, Ember Market, Old Bramble Mill,
